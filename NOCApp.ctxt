@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=NOCApp
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=bookingId\ cylinderId\ cylinderType\ basePrice\ weight\ bookingMonth\ subsidyAmount\ citizenshipNumber\ businessLicense\ quantity
+comment2.target=void\ addBooking(java.lang.String,\ java.lang.String,\ java.lang.String,\ double,\ double,\ java.lang.String,\ double,\ java.lang.String,\ java.lang.String,\ int)
+comment3.params=bookingId
+comment3.target=boolean\ bookingIdExists(java.lang.String)
+comment4.params=cylinderId
+comment4.target=boolean\ cylinderIdExists(java.lang.String)
+comment5.params=citizenshipNumber\ bookingMonth
+comment5.target=boolean\ quotaFull(java.lang.String,\ java.lang.String)
+numComments=6

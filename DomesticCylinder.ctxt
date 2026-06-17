@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=DomesticCylinder
+comment1.params=bookingId\ cylinderId\ cylinderType\ basePrice\ weight\ bookingMonth\ subsidyAmount\ citizenshipNumber
+comment1.target=DomesticCylinder(java.lang.String,\ java.lang.String,\ java.lang.String,\ double,\ double,\ java.lang.String,\ double,\ java.lang.String)
+comment2.params=
+comment2.target=double\ getSubsidyAmount()
+comment3.params=
+comment3.target=java.lang.String\ getCitizenshipNumber()
+comment4.params=citizenshipNumber
+comment4.target=void\ setCitizenshipNumber(java.lang.String)
+comment5.params=subsidyAmount
+comment5.target=void\ setSubsidyAmount(double)
+comment6.params=
+comment6.target=double\ calculateFinalPrice()
+comment7.params=
+comment7.target=void\ display()
+numComments=8
