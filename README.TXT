@@ -5,8 +5,8 @@ all they need to know. The comments should usually include at least:
 ------------------------------------------------------------------------
 
 PROJECT TITLE:
-PURPOSE OF PROJECT:
-VERSION or DATE:
+PURPOSE OF PROJECT: Milestone 1
+VERSION or DATE: 19th july , 2026
 HOW TO START THIS PROJECT:
 AUTHORS:
 USER INSTRUCTIONS:
